@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">Mi<span>Portfolio</span></a>
+    <button class="menu-btn" id="menuToggle">☰</button>
+    <nav id="navMenu" class="nav hidden">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="gallery.html">Galería</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section contact-form animate-fade-in">
+    <h2>Contáctame</h2>
+    <form id="contactForm">
+      <div class="input-group">
+        <input type="text" name="name" placeholder="Tu nombre" required />
+        <input type="email" name="email" placeholder="Tu email" required />
+      </div>
+      <textarea name="message" placeholder="Tu mensaje..." required></textarea>
+      <button type="submit" class="btn animate-bounce">Enviar Mensaje</button>
+    </form>
+  </section>
+
+  <footer class="footer animate-slide-up delay-2">
+    <p>&copy; 2025 Julio Anthony.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

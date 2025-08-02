@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">Mi<span>Portfolio</span></a>
+    <button class="menu-btn" id="menuToggle">☰</button>
+    <nav id="navMenu" class="nav hidden">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="gallery.html">Galería</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section gallery">
+    <h2 class="animate-fade-in">Mi Galería</h2>
+    <div class="grid" id="imageGrid">
+      <img
+        src="assets/images/DALL%C2%B7E%202025-03-27%2018.21.30%20-%20A%20beautiful%20woman%20with%20a%20curvy%2C%20well-proportioned%20body%2C%20standing%20confidently%20in%20a%20stylish%20setting.%20She%20has%20wide%20hips%2C%20a%20defined%20waist%2C%20and%20a%20graceful%20.webp"
+        alt="Foto 1"
+        class="gallery-img animate-fade-in delay-1"
+      />
+      <img
+        src="assets/images/DALL%C2%B7E%202025-03-07%2021.42.26%20-%20A%20highly%20realistic%20image%20of%20an%20elegant%20woman%20with%20a%20well-proportioned%20body%2C%20graceful%20curves%2C%20and%20a%20defined%20waist%2C%20shopping%20in%20a%20modern%20supermarket.%20Sh.webp"
+        alt="Foto 2"
+        class="gallery-img animate-fade-in delay-2"
+      />
+      <img
+        src="assets/images/DALL%C2%B7E%202025-03-08%2018.46.12%20-%20A%20professional%20and%20elegant%20logo%20for%20'DonJulio%20S%C3%BAper'%2C%20a%20supermarket%20brand.%20The%20design%20should%20incorporate%20a%20modern%2C%20clean%20font%20with%20a%20slight%20emphasis%20o.webp"
+        alt="Foto 3"
+        class="gallery-img animate-fade-in delay-3"
+      />
+      <img
+        src="assets/images/DALL%C2%B7E%202025-03-18%2000.18.20%20-%20A%20beautiful%20and%20curvy%20woman%20shopping%20in%20a%20supermarket%20named%20'Don%20Julio%20Super'.%20She%20has%20an%20hourglass%20figure%2C%20long%20wavy%20hair%2C%20and%20is%20wearing%20a%20stylish%20o.webp"
+        alt="Foto 4"
+        class="gallery-img animate-fade-in delay-4"
+      />
+    </div>
+
+    <div class="upload animate-slide-up delay-2">
+      <h3>Sube tu foto</h3>
+      <input type="file" id="fileInput" accept="image/*" />
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Julio Anthony.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
